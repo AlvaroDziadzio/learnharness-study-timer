@@ -1,0 +1,12 @@
+{
+  "apiVersion": 1,
+  "id": "study-timer",
+  "name": "Study Timer",
+  "icon": "clock",
+  "version": "0.1.0",
+  "minAppVersion": "0.9.2",
+  "description": "Record active study time per session and flashcard review, and review your history by range, hour and day.",
+  "main": "main.js",
+  "backend": "backend.cjs",
+  "styles": "styles.css"
+}
