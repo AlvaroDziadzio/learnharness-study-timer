@@ -26,7 +26,7 @@ The idle limit and the first day of the week are in the plugin's settings.
 Requires LearnHarness 0.9.2 or later.
 
 ```sh
-git clone <repository-url> "<plugins-directory>/study-timer"
+git clone https://github.com/AlvaroDziadzio/learnharness-study-timer.git "<plugins-directory>/study-timer"
 cd "<plugins-directory>/study-timer"
 npm run sdk     # needs a LearnHarness checkout at ../learnharness; or copy the authoring skill's types/ into .sdk/
 npm ci
